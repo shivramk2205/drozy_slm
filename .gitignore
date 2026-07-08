@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Data files (large binary)
+*.npz
+
+# Preprocessed multimodal CSVs
+multimodal_data/
+
+# Model artifacts
+artifacts/
+
+# IDE
+.idea/
+.vscode/

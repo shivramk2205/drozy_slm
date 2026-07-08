@@ -1,0 +1,12 @@
+[
+{
+"instruction": "Explain the prediction of driver state",
+"input": "Prediction: Drowsy, Confidence: 0.82, HRV: low",
+"output": "The driver is likely experiencing fatigue because heart rate variability has decreased, which is commonly observed when alertness declines."
+},
+{
+"instruction": "Explain the prediction of driver state",
+"input": "Prediction: Alert, Confidence: 0.90, HRV: stable",
+"output": "The ECG signal shows stable heart rate variability indicating normal autonomic activity, suggesting the driver remains alert."
+}
+]
